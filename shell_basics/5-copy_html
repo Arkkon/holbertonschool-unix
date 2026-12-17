@@ -1,2 +1,2 @@
 #!/bin/bash
-for file in *.html; do [[ ! -f ../"$file" || "$file" -nt ../"$file" ]] && cp "$file" ..
+find . -maxdepth 1 -name '*.html' -exec cp -u {} .. \+
